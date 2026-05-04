@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core JS Expense Tracker</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Expense Tracker</h2>
+        
+        <div class="balance-container">
+            <h4>Your Balance</h4>
+            <h1 id="balance">Rs. 0.00</h1>
+        </div>
+
+        
+        <h3>Add New Transaction</h3>
+        <form id="form">
+            <div class="form-control">
+                <label for="text">Description</label>
+                <input type="text" id="text" placeholder="Enter Description..." required>
+                <br>
+                <label for="type">Transaction Type</label>
+                <select id="type">
+                    <option value="income">Income(+)</option>
+                    <option value="expense">Expense(-)</option>
+                </select>
+                <br>
+                <label for="amount">Amount</label>
+                <input type="number" id="amount" placeholder="Enter Amount..." required>
+            </div>
+            <br>
+            <button class="btn">Add</button>
+            <br>
+            
+        </form>
+
+        <h3>History</h3>
+        <ul id="list" class="list"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

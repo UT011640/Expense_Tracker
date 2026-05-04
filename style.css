@@ -1,0 +1,116 @@
+body{
+    background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);
+    color:#f5ecec;
+    font-family: 'Courier New', Courier, monospace;
+    display:flex;
+    justify-content:center;
+    margin: 10px;
+}
+
+.container{
+    width: 100%;
+    max-width: 400px;
+    background: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 50px rgb(8, 4, 243);
+}
+
+h2{
+    border-bottom: 1px solid#220ce7;
+    padding-bottom: 10px;
+    text-align: center;
+    color: rgb(248, 248, 253);
+    font-style: italic;  
+}
+
+h3{
+    margin-top: 30px;
+    border-bottom: 1px solid#1c18d6;
+    padding-bottom: 5px; 
+    font-family: monospace;
+}
+
+.balance-container{
+    background-color: white;
+    width: 100%;
+    text-align: center;
+    padding: 5px ;
+    border-radius: 10px;
+    box-sizing: border-box;
+    color: rgb(0, 0, 0);
+   box-shadow: 0 10px 30px rgb(133, 148, 223);
+}
+
+.list{
+    list-style-type: none;
+    padding: 5px;
+    margin-bottom: 30px;
+}
+
+.list li{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 10px ;
+    border-radius: 5px;
+    position: relative;
+    color: #000000;
+}
+
+.list li.plus{
+    border-right: 6px solid #288a51;
+    box-shadow:0 10px 20px rgb(38, 136, 46);
+}
+
+.list li.minus{
+    border-right: 6px solid #db3927;
+     box-shadow:0 10px 20px rgb(224, 39, 39);
+}
+
+.form-control label{
+    display:block;
+    margin: 10px 0 5px;
+    font-weight: 600px;
+    font-style: italic;
+    font-family: cursive;
+}
+input,select{
+    width: 100%;
+    padding: 12px ;
+    border: 1px solid#1613bd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+    box-shadow: 0 10px 30px rgb(133, 148, 223);
+}
+.btn{
+    cursor: pointer;
+    background-color: #070ac7;
+    color: #fff;
+    border: 0;
+    display: block;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    margin-top: 20px;
+    font-size: 16px;
+    transition:0.5s ;
+}
+.btn:hover{
+    background-color: #0ba3df;
+}
+.delete-button{
+    cursor: pointer;
+    background-color:#000000;
+    color: white;
+    border: 0; 
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+.delete-button:hover{
+    background-color: rgb(255, 0, 0);
+}
